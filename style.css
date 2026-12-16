@@ -1,0 +1,140 @@
+.logo {
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+
+}
+
+.saythaqida {
+    width: 1200px;
+    margin: 0 auto;
+    border: 7px ridge rgb(21, 255, 0);
+    border-radius: 40px;
+    display: flex;
+    border: 7px rgb(17, 0, 255) double;
+    margin-top: 20px;
+    background-image: linear-gradient(to right, blue, white, blue);
+}
+
+.mant {
+    margin-top: 40px;
+    text-align: center;
+    margin-bottom: 15px;
+    padding: 5px;
+}
+
+.kirishsoz {
+    background-color: greenyellow;
+}
+
+.foot {
+    text-align: center;
+    background-color: yellow;
+}
+
+.photos {
+    text-align: center;
+    border: 3px double black;
+    border-radius: 40px;
+    padding: 5px;
+    background-color: rgb(199, 206, 192);
+    margin-bottom: 25px;
+}
+
+.nav {
+    height: 240px;
+    width: 300px;
+    margin-left: 900px;
+    font-size: larger;
+    background-image: url(images/logo/bayroq.webp);
+    border: 2px ridge black;
+    border-radius: 40px;
+}
+
+.bolim {
+    background-color: aqua;
+    padding: 25px;
+    text-align: center;
+    border: 4px ridge black;
+    border-radius: 40px;
+}
+
+.otkazish {
+    text-align: center;
+}
+
+.video {
+    border: 5px ridge black;
+    border-radius: 40px;
+    background-color: aquamarine;
+    margin-bottom: 30px;
+}
+
+.sam {
+    margin-left: 200px;
+    width: 1500px;
+    padding: 20px;
+}
+
+.mat {
+    text-align: center;
+    background-color: rgb(174, 204, 204);
+    margin: 0 auto;
+    border: 3px ridge black;
+    border-radius: 40px;
+}
+
+.tug {
+    background-color: chartreuse;
+    margin-left: 850px;
+    margin-top: 35px;
+    width: 100px;
+    height: 50px;
+    border: 2px ridge black;
+    border-radius: 40px;
+}
+
+.buxvd {
+    background-color: aqua;
+    border: 3px ridge black;
+    border-radius: 40px;
+}
+
+.vdbux {
+    width: 1500px;
+    margin-left: 200px;
+    padding: 20px;
+}
+
+.mata {
+    background-color: rgb(124, 121, 121);
+    border: 2px ridge black;
+    border-radius: 40px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.xv {
+    width: 1500px;
+    margin-left: 200px;
+    padding: 20px;
+}
+.xivd {
+    background-color: aqua;
+    border: 3px ridge black;
+    border-radius: 40px;
+}
+.xvmat {
+    background-color: rgb(86, 88, 88);
+    border: 2px ridge black;
+    border-radius: 40px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+.yakun {
+    background-image: linear-gradient(to right,gold, red,white,rgb(5, 247, 5),rgb(218, 51, 84));
+    margin: 0 auto;
+    border: 2px ridge black;
+    border-radius: 40px;
+    margin-bottom: 40px;
+}
